@@ -80,7 +80,7 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
         fabAdd = findViewById(R.id.fab_add_product);
         layoutCarouselSection = findViewById(R.id.layout_carousel_section);
 
-        // Setup Drawer Toggle
+        // Setup Drawer Toggle and Sync
         ActionBarDrawerToggle toggle = new ActionBarDrawerToggle(
                 this, drawerLayout, toolbar, R.string.drawer_open, R.string.drawer_close);
         drawerLayout.addDrawerListener(toggle);
