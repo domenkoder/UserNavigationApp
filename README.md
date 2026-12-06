@@ -1,4 +1,4 @@
-# TechStore Showcase App 📱🛒
+# TechStore Showcase App 📱
 
 **TechStore Showcase** is an Android mobile application developed as part of the **Mobile Applications** course (Naloga 8: Uporabniška navigacija in delo z meniji / User Navigation & Menus). 
 
