@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">TechStore Showcase</string>
+    <string name="app_subtitle">Product Catalog &amp; Showcase</string>
+    <string name="user_email">catalog@techstore.com</string>
+
+    <!-- Navigation Drawer -->
+    <string name="nav_general">General</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_footwear">Footwear</string>
+    <string name="nav_clothing">Clothing</string>
+    <string name="nav_electronics">Electronics</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_share">Share App</string>
+    <string name="nav_about">About</string>
+
+    <!-- Options Menu & Actions -->
+    <string name="action_search">Search products</string>
+    <string name="action_add">Add Product</string>
+    <string name="action_toggle_view">Toggle View</string>
+    <string name="action_sort">Sort By</string>
+    <string name="action_sort_title_asc">Title (A to Z)</string>
+    <string name="action_sort_title_desc">Title (Z to A)</string>
+    <string name="action_sort_price_asc">Price (Low to High)</string>
+    <string name="action_sort_price_desc">Price (High to Low)</string>
+    <string name="action_sort_rating">Highest Rated</string>
+    <string name="action_filter_favorites">Filter Favorites</string>
+
+    <!-- Context Menu -->
+    <string name="menu_edit">Edit</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_delete">Delete</string>
+    <string name="menu_favorite">Favorite</string>
+    <string name="menu_unfavorite">Unfavorite</string>
+    <string name="menu_copy">Copy to Clipboard</string>
+
+    <!-- Tabs -->
+    <string name="tab_all">All Products</string>
+    <string name="tab_footwear">Footwear</string>
+    <string name="tab_clothing">Clothing</string>
+    <string name="tab_electronics">Electronics</string>
+    <string name="tab_favorites">Favorites</string>
+
+    <!-- Home Section Titles -->
+    <string name="section_featured">Featured Products</string>
+    <string name="badge_featured">FEATURED</string>
+    <string name="section_categories">Product Categories</string>
+
+    <!-- Product Form -->
+    <string name="title_add_product">Add New Product</string>
+    <string name="title_edit_product">Edit Product</string>
+    <string name="label_product_title">Product Title</string>
+    <string name="hint_product_title">Enter product title</string>
+    <string name="label_category">Category</string>
+    <string name="label_price">Price ($)</string>
+    <string name="hint_price">0.00</string>
+    <string name="label_short_desc">Short Description</string>
+    <string name="hint_short_desc">Brief product summary</string>
+    <string name="label_long_desc">Full Description</string>
+    <string name="label_desc_specs">Description &amp; Specifications</string>
+    <string name="hint_long_desc">Enter detailed specifications and description</string>
+    <string name="label_is_favorite">Mark as Favorite</string>
+    <string name="btn_save">Save Product</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Dialogs & Alerts -->
+    <string name="dialog_delete_title">Delete Product</string>
+    <string name="dialog_delete_message">Are you sure you want to delete "%1$s"? This action cannot be undone.</string>
+    <string name="btn_delete">Delete</string>
+
+    <!-- About Dialog -->
+    <string name="dialog_about_title">About TechStore Showcase</string>
+    <string name="dialog_about_message">TechStore Showcase App v1.0\nAuthor: Domen Koder\nCourse: Mobile Applications\n\nThis app demonstrates Advanced Android Navigation (Drawer, ViewPager2, Tabs, Master/Detail Flow, Menus, Persistent Storage).</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Messages -->
+    <string name="msg_product_saved">Product saved successfully.</string>
+    <string name="msg_product_deleted">Product deleted.</string>
+    <string name="msg_copied_clipboard">Copied to clipboard!</string>
+    <string name="msg_share_app">Check out TechStore Showcase App for finding the best tech, clothing, and footwear!</string>
+    <string name="msg_empty_list">No products found matching your search or category.</string>
+    <string name="err_title_required">Product title is required.</string>
+    <string name="err_price_required">Valid price is required.</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Settings</string>
+    <string name="setting_dark_theme">Dark Theme</string>
+    <string name="setting_dark_theme_summary">Enable dark mode UI theme</string>
+
+    <string name="setting_view_mode">Default View Mode</string>
+    <string name="view_mode_list">List View</string>
+    <string name="view_mode_grid">Grid View</string>
+    <string name="setting_font_size">Font Size</string>
+    <string name="font_size_normal">Normal</string>
+    <string name="font_size_large">Large</string>
+
+    <string name="drawer_open">Open navigation drawer</string>
+    <string name="drawer_close">Close navigation drawer</string>
+</resources>
